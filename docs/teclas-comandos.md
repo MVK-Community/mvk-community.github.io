@@ -12,21 +12,28 @@ description: Todas las teclas y comandos de jugador de MVK Community, ordenados 
 | ++f2++ | Menú de organización / banda |
 | ++f3++ | Menú radial (acciones rápidas) |
 | ++f4++ | Llaves de vehículos |
-| ++f5++ | CAD de policía (solo policía) |
+| ++f5++ | Menú de tu trabajo (policía, EMS, mecánico, inmobiliaria) |
 | ++f6++ | Concesionario |
 | ++f7++ | Facturas |
 | ++f9++ | Limitador de velocidad del CarPlay |
+| ++f10++ | Menú de tu casa |
 | ++f11++ | Cambiar distancia de voz |
 | ++tab++ | Inventario |
 | ++t++ | Chat |
-| ++alt++ izquierdo | Interactuar (personas, objetos, vehículos) |
+| ++i++ | Ayuda rápida (teclas y comandos) |
+| ++alt++ izquierdo | El ojo: interactuar con personas, objetos y vehículos |
 | ++caps-lock++ (mantener) | Hablar por radio |
+| ++u++ | Abrir / cerrar tu vehículo |
+| ++m++ | Arrancar / parar el motor |
 | ++b++ | Cinturón |
-| ++x++ | Manos arriba / cancelar acción |
+| ++k++ | Maletero |
+| ++x++ | Manos arriba (también dentro del coche) / cancelar acción |
 | ++q++ (en vehículo) | Abrir CarPlay |
 | ++home++ (en vehículo) | Piloto automático |
 | ++o++ | Selector de personaje |
 
+!!! info "Todo con el ojo"
+    En MVK casi nada se usa con «pulsa E». Mantén ++alt++ izquierdo, apunta a la persona, el objeto o el vehículo y elige la opción. Dentro de un vehículo sí verás la tecla en pantalla.
 !!! tip "Cambiar teclas"
     Puedes cambiar casi todas las teclas en **Ajustes → Teclas → FiveM** de GTA V.
 
@@ -42,6 +49,8 @@ description: Todas las teclas y comandos de jugador de MVK Community, ordenados 
 | `/911 [texto]` | Llamar a emergencias |
 | `/911e` | Emergencia rápida |
 | `/report [texto]` | Pedir ayuda al staff |
+| `/dados [caras]` | Tirar un dado; lo ven los que están cerca |
+| `/moneda` | Lanzar una moneda: cara o cruz |
 
 ## Personaje
 
@@ -73,6 +82,9 @@ description: Todas las teclas y comandos de jugador de MVK Community, ordenados 
 | `/openkeys` | Menú de llaves (++f4++) |
 | `/tracker` | Localizar tu vehículo |
 | `/toggleseatbelt` | Cinturón (++b++) |
+| `/maletero` | Abrir o cerrar el maletero (++k++) |
+| `/capo` | Abrir o cerrar el capó |
+| `/ventanas` | Subir o bajar las ventanillas |
 | `/fuelmarket` | Mercado de combustible |
 | `/carplay` | Abrir el CarPlay (++q++) |
 | `/autopilot` | Piloto automático al destino marcado (++home++) |
@@ -84,7 +96,7 @@ description: Todas las teclas y comandos de jugador de MVK Community, ordenados 
 | Comando | Para qué sirve |
 |---|---|
 | `/housebrowser` | Ver casas en venta |
-| `/houseMenu` | Menú de tu casa (también en ++f3++) |
+| `/houseMenu` | Menú de tu casa (++f10++) |
 | `/ApartmentDecoration` | Decorar tu apartamento |
 
 ## Voz y radio
@@ -117,3 +129,5 @@ Estos comandos solo funcionan si tienes el trabajo correspondiente.
 | `/arcadedeposit` | Depositar en los recreativos |
 | `/redeemvip [código]` | Canjear un código VIP |
 | `/streamermode` | Modo streamer (silencia música con copyright) |
+| `/ayuda` | Ayuda rápida con las teclas principales (++i++) |
+| `/discord` · `/wiki` | Te da el enlace al Discord o a esta wiki |

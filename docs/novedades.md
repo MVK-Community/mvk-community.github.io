@@ -6,8 +6,16 @@ description: Lo último que ha llegado a MVK Community.
 
 Lo último que ha llegado a la ciudad, tal y como se anuncia dentro del juego. Lo más reciente, arriba.
 
+## 14 de diciembre de 2026
+
+- **Más vida.** Armas a la vista y con animación al sacarlas, puestos de comida y coche de cortesía en el aeropuerto, búnkeres a precios reales y todo se usa ya con el ojo, sin teclas flotantes.
+- **Teclas con sentido.** ++f5++ abre el menú de tu trabajo, ++f10++ el de tu casa, ++k++ el maletero e ++i++ una ayuda rápida con todo lo importante. Mira [Teclas y comandos](teclas-comandos.md).
+- **Tu historia desde cero.** Los personajes nuevos llegan sin papeles: el DNI y el carné de conducir se consiguen en la ciudad.
+
 ## 13 de diciembre de 2026
 
+- **Cajeros y Discord.** Los cajeros de las 24/7 y gasolineras ya funcionan, y tu Discord enseña que estás en la ciudad.
+- **Golpes renovados.** Los atracos a tiendas y al Fleeca se han rehecho para los locales nuevos.
 - **Tu HUD, siempre.** El HUD de MVK ya carga igual para todos desde el primer segundo, y la música del coche y del móvil va más fina. Entra y disfrútalo.
 - **Sin radares.** Se acabaron los radares de velocidad en la ciudad. Conduce con cabeza: la policía sigue patrullando.
 - **HUD renovado.** Radar neón, logo y avisos de policía mejor colocados para que nada te tape la acción. Entra y compruébalo.

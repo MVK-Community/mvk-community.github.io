@@ -21,6 +21,9 @@ Al entrar por primera vez verás la pantalla de carga y después el **selector d
 
 Tu personaje aterriza en el **aeropuerto internacional**. A partir de ahí, la ciudad es tuya.
 
+- En la terminal hay **puestos de comida** para llenar el estómago antes de salir.
+- En la salida, un encargado te **presta un coche sencillo** durante una hora para que puedas moverte: apúntale con el ojo (++alt++ izquierdo) y pídeselo.
+
 La próxima vez que entres aparecerás en tu **última ubicación**.
 
 ## 3. Con qué empiezas
@@ -29,7 +32,7 @@ La próxima vez que entres aparecerás en tu **última ubicación**.
 |---|---|
 | Efectivo | **$150** |
 | Banco | **$1,500** |
-| Documentos | DNI y carné de conducir |
+| Documentos | Ninguno: el DNI se solicita en comisaría y el carné de conducir hay que sacárselo |
 | Teléfono | Ninguno: se compra en cualquier 24/7, desde $399 |
 | Vivienda | Ninguna: tendrás que alquilar o comprar |
 | Vehículo | Ninguno: tendrás que comprarlo |
@@ -51,6 +54,7 @@ La economía está en **dólares (USD)** y se basa en precios reales de Los Áng
 - Mantén ++alt++ izquierdo para interactuar con personas, objetos y vehículos.
 - Mantén ++caps-lock++ para hablar por radio.
 - ++b++ abrocha el cinturón: úsalo, los accidentes duelen.
+- ++i++ abre una ayuda rápida con las teclas principales.
 
 Todas las teclas y comandos están en [Teclas y comandos](teclas-comandos.md).
 
