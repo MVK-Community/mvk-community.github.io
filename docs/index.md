@@ -22,6 +22,8 @@ Una ciudad viva, con economía realista en dólares, coches que corren como los 
 
 </div>
 
+<div class="mvk-cinta" aria-hidden="true"><div><span>Rol serio</span><span>Por voz</span><span>Mayores de 18</span><span>Economía en dólares</span><span>Un personaje por jugador</span><span>Tope de 300 km/h</span><span>Policía y EMS de jugadores</span><span>Negocios propios</span><span>Sin pagar por ventaja</span><span>Rol serio</span><span>Por voz</span><span>Mayores de 18</span><span>Economía en dólares</span><span>Un personaje por jugador</span><span>Tope de 300 km/h</span><span>Policía y EMS de jugadores</span><span>Negocios propios</span><span>Sin pagar por ventaja</span></div></div>
+
 <div class="mvk-datos">
   <div><b>18+</b><span>Rol serio y por voz</span></div>
   <div><b>1</b><span>Personaje por jugador</span></div>
@@ -121,3 +123,14 @@ Una ciudad viva, con economía realista en dólares, coches que corren como los 
 
 !!! tip "¿Te atascas?"
     Dentro del juego, `/report [texto]` avisa al staff. Fuera, abre un ticket privado en el canal **abrir-ticket** del Discord.
+
+<div class="mvk-cta" markdown>
+
+## ¿Listo para escribir tu historia?
+
+Entra al Discord, aprueba la allowlist y aterriza en la ciudad.
+
+[Entrar al Discord](https://discord.gg/ZKEufU2d8J){ .md-button .md-button--primary }
+[Cómo entrar](como-entrar.md){ .md-button }
+
+</div>

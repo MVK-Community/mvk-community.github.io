@@ -49,6 +49,9 @@ extra:
 extra_css:
   - stylesheets/mvk.css
 
+extra_javascript:
+  - javascripts/mvk.js
+
 plugins:
   - search:
       lang: es
