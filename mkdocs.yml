@@ -1,0 +1,84 @@
+site_name: MVK Community · Wiki
+site_description: Guía oficial de MVK Community, servidor español de rol serio en FiveM. Normativa, cómo entrar, teclas, trabajos, vehículos y vivienda.
+site_url: https://mvk-community.github.io/
+repo_url: https://github.com/MVK-Community/mvk-community.github.io
+repo_name: MVK-Community
+edit_uri: ""
+copyright: © MVK Community · Proyecto no afiliado a Rockstar Games ni Take-Two Interactive
+
+theme:
+  name: material
+  language: es
+  logo: assets/logo.png
+  favicon: assets/logo.png
+  font:
+    text: Inter
+    code: JetBrains Mono
+  palette:
+    scheme: slate
+    primary: custom
+    accent: custom
+  features:
+    - navigation.tabs
+    - navigation.tabs.sticky
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - navigation.instant
+    - navigation.instant.progress
+    - navigation.tracking
+    - search.suggest
+    - search.highlight
+    - search.share
+    - content.tabs.link
+    - content.code.copy
+    - toc.follow
+  icon:
+    repo: fontawesome/brands/github
+
+extra:
+  generator: false
+  social:
+    - icon: material/play-circle
+      link: https://cfx.re/join/4ga4je8
+      name: Entrar al servidor
+
+extra_css:
+  - stylesheets/mvk.css
+
+plugins:
+  - search:
+      lang: es
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+      title: En esta página
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.keys
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+
+nav:
+  - Inicio: index.md
+  - Normativa: normas.md
+  - Empezar:
+      - Cómo entrar: como-entrar.md
+      - Primeros pasos: primeros-pasos.md
+      - Teclas y comandos: teclas-comandos.md
+  - La ciudad:
+      - Trabajos: trabajos.md
+      - Vehículos: vehiculos.md
+      - Vivienda: vivienda.md
+      - Teléfono y CarPlay: telefono-carplay.md
+  - Ayuda:
+      - Preguntas frecuentes: faq.md
+      - Novedades: novedades.md

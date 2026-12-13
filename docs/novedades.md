@@ -1,0 +1,27 @@
+---
+description: Lo último que ha llegado a MVK Community.
+---
+
+# Novedades
+
+Lo último que ha llegado a la ciudad, tal y como se anuncia dentro del juego. Lo más reciente, arriba.
+
+## 13 de diciembre de 2026
+
+- **Tu HUD, siempre.** El HUD de MVK ya carga igual para todos desde el primer segundo, y la música del coche y del móvil va más fina. Entra y disfrútalo.
+- **Sin radares.** Se acabaron los radares de velocidad en la ciudad. Conduce con cabeza: la policía sigue patrullando.
+- **HUD renovado.** Radar neón, logo y avisos de policía mejor colocados para que nada te tape la acción. Entra y compruébalo.
+- **Mapa nuevo.** La ciudad estrena mapa y radar con estilo neón nocturno, más limpio y fácil de leer. Pulsa ESC y descúbrelo.
+- **Todo más fino.** Inventario más limpio y centrado, y mejoras en garajes, viviendas, talleres y trabajos. Tu ciudad, cada día mejor.
+- **Juego limpio.** Hemos reforzado la protección de la ciudad para que todo el mundo juegue en igualdad de condiciones. En MVK las trampas no tienen sitio.
+
+## 12 de diciembre de 2026
+
+- **Gánate la vida.** Pesca, caza, tala, minería y reparto de periódicos ya funcionan al completo. Elige tu oficio y empieza a facturar.
+- **Velocidad real.** Cada coche corre como su versión de verdad: de los utilitarios a los superdeportivos más salvajes. Siente la diferencia al volante.
+- **Más cómodo que nunca.** Aparcacoches en cada garaje, una LSPD con flota de estreno y todo a un clic con el ojo. Tu historia empieza aquí.
+- **Tu primer móvil te espera.** Pásate por cualquier 24/7 y hazte con el tuyo desde $399. Llamadas, mensajes, música y radio en la palma de tu mano.
+- **Una ciudad renovada.** Hospital, comisaría, bancos, Ammu-Nation y talleres Benny's completamente nuevos. Sal a explorar: Los Santos nunca se vio tan bien.
+
+!!! tip "Entérate antes que nadie"
+    Las novedades también se publican en el canal **novedades** de nuestro Discord. Activa el aviso en el canal **avisos**.
