@@ -39,6 +39,9 @@ theme:
 extra:
   generator: false
   social:
+    - icon: fontawesome/brands/discord
+      link: https://discord.gg/ZKEufU2d8J
+      name: Discord de MVK Community
     - icon: material/play-circle
       link: https://cfx.re/join/4ga4je8
       name: Entrar al servidor

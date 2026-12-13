@@ -21,6 +21,8 @@ Entrar en MVK lleva unos minutos. Solo te pedimos que conozcas las normas antes 
 
 Es el centro de la comunidad: anuncios, novedades, soporte y el acceso a la ciudad. Al entrar tendrás el rol **Visitante**, con el que ya puedes leer la información y hacer el cuestionario.
 
+[Entrar al Discord](https://discord.gg/ZKEufU2d8J){ .md-button .md-button--primary }
+
 ### 2. Lee la normativa
 
 Está en la [página de normativa](normas.md) y también dentro del Discord, en el canal **normas**, capítulo a capítulo. No hace falta memorizarla: basta con entender cómo se juega aquí.

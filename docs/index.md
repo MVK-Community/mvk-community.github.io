@@ -18,6 +18,7 @@ Una ciudad viva, con economía realista en dólares, coches que corren como los 
 
 [Cómo entrar](como-entrar.md){ .md-button .md-button--primary }
 [Leer la normativa](normas.md){ .md-button }
+[Discord](https://discord.gg/ZKEufU2d8J){ .md-button }
 
 </div>
 
@@ -31,7 +32,7 @@ Una ciudad viva, con economía realista en dólares, coches que corren como los 
 ## De cero a la ciudad en cuatro pasos
 
 <div class="mvk-pasos">
-  <div><b>Entra al Discord</b><span>Es donde está la comunidad, el soporte y los avisos.</span></div>
+  <div><b><a href="https://discord.gg/ZKEufU2d8J">Entra al Discord</a></b><span>Es donde está la comunidad, el soporte y los avisos.</span></div>
   <div><b>Lee la normativa</b><span>Corta y clara. Entrar en la ciudad implica aceptarla.</span></div>
   <div><b>Aprueba la allowlist</b><span>Un cuestionario de 15 preguntas sobre situaciones de rol.</span></div>
   <div><b>Conéctate</b><span>Crea tu personaje y aterriza en el aeropuerto.</span></div>
