@@ -273,7 +273,7 @@ Son los términos que se usan en cualquier servidor de rol. Los capítulos sigui
 | --- | --- | --- | --- | --- |
 | Cajero o vivienda | 1–2 | 2 | 3 | 0 |
 | Tienda 24/7 o licorería | 1–2 | 2 | 3 | 1 |
-| Joyería o sucursal bancaria | 2–4 | 4 | 5 | 2 |
+| Joyería o sucursal bancaria | 2–4 | 3 | 5 | 2 |
 | Furgón blindado | 2–4 | 4 | 5 | 0 |
 | Banco central | 4–6 | 6 | 8 | 3 |
 
