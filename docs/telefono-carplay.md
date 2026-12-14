@@ -34,6 +34,7 @@ Dentro de un vehículo pulsa ++q++ (o `/carplay`) para abrir el CarPlay.
 | Función | Cómo |
 |---|---|
 | Abrir CarPlay | ++q++ o `/carplay` |
+| Música | Busca una canción, pega un enlace de YouTube o elige una emisora de la lista |
 | Piloto automático al destino marcado | ++home++ o `/autopilot` |
 | Limitador de velocidad | ++f9++ |
 
