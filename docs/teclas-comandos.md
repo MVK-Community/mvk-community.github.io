@@ -51,6 +51,8 @@ description: Todas las teclas y comandos de jugador de MVK Community, ordenados 
 | `/report [texto]` | Pedir ayuda al staff |
 | `/dados [caras]` | Tirar un dado; lo ven los que están cerca |
 | `/moneda` | Lanzar una moneda: cara o cruz |
+| `/ocultararmas` | Esconder las armas que llevas a la vista (lanza un `/do` automático) |
+| `/mostrararmas` | Dejar de esconderlas (lanza un `/do` automático) |
 
 ## Personaje
 

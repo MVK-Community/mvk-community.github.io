@@ -8,6 +8,7 @@ Lo último que ha llegado a la ciudad, tal y como se anuncia dentro del juego. L
 
 ## 14 de diciembre de 2026
 
+- **Instapic.** Estrena Instapic en tu móvil: historias con música, instantáneas y mensajes. El concesionario supera los 300 vehículos, ahora con 4x4, y puedes esconder tus armas con `/ocultararmas`.
 - **Más vida.** Armas a la vista y con animación al sacarlas, puestos de comida y coche de cortesía en el aeropuerto, búnkeres a precios reales y todo se usa ya con el ojo, sin teclas flotantes.
 - **Teclas con sentido.** ++f5++ abre el menú de tu trabajo, ++f10++ el de tu casa, ++k++ el maletero e ++i++ una ayuda rápida con todo lo importante. Mira [Teclas y comandos](teclas-comandos.md).
 - **Tu historia desde cero.** Los personajes nuevos llegan sin papeles: el DNI y el carné de conducir se consiguen en la ciudad.

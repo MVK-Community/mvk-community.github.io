@@ -12,6 +12,7 @@ Algunas de sus apps:
 
 - **Llamadas y mensajes**: habla con otros jugadores y con los servicios de emergencia.
 - **Banco**: consulta tu saldo y haz transferencias.
+- **Instapic**: la red social de la ciudad. Publica fotos, sube historias con música, envía instantáneas que desaparecen al abrirlas y habla por mensajes.
 - **Facturas**: paga y gestiona tus facturas (también con ++f7++).
 - **GPS y mapas**.
 - **Empleo**: ofertas de trabajo y candidaturas.

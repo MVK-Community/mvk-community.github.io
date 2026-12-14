@@ -6,7 +6,7 @@ description: Concesionario, precios, llaves, garajes, gasolina y CarPlay en MVK 
 
 ## Comprar un vehículo
 
-Los vehículos se compran en el **concesionario** (++f6++). Allí puedes ver cada modelo, sus estadísticas y su precio antes de comprar.
+Los vehículos se compran en el **concesionario** (++f6++). Allí puedes ver cada modelo, sus estadísticas y su precio antes de comprar. Hay más de 300 modelos repartidos en diez categorías: compactos, sedanes, todocaminos, 4x4, cupés, muscle, clásicos, deportivos, superdeportivos y motos.
 
 Precios orientativos (economía realista de Los Ángeles):
 
