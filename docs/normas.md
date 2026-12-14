@@ -329,14 +329,14 @@ Son los términos que se usan en cualquier servidor de rol. Los capítulos sigui
 | T02 | Saltarse una señal o circular sin documentación | $200 | — |
 | T03 | Exceso de velocidad | $250 | — |
 | T04 | Conducción temeraria | $750 | — |
-| T05 | Abandonar un accidente con heridos | $1,000 | 3 min |
-| T06 | Fuga ante una orden clara de parada | $1,000 | 3 min |
+| T05 | Abandonar un accidente con heridos | $1,000 | 10 min |
+| T06 | Fuga ante una orden clara de parada | $1,000 | 10 min |
 | C01 | Alteración del orden público | $250 | — |
 | C02 | Daños intencionados a bienes ajenos | $500 | — |
 | C03 | Hurto sin intimidación | $750 | — |
-| C04 | Robo de vehículo o allanamiento de vivienda | $1,500 | 4 min |
-| C05 | Estafa | $1,500 | 4 min |
-| C06 | Venta de mercancía ilegal | $1,500 | 5 min |
+| C04 | Robo de vehículo o allanamiento de vivienda | $1,500 | 15 min |
+| C05 | Estafa | $1,500 | 15 min |
+| C06 | Venta de mercancía ilegal | $1,500 | 15 min |
 
 **18.2 Advertencia.** En T01, T02, T03 y C01, si no hay daños y se corrige en el momento, el agente puede dejarlo en una advertencia.
 
@@ -346,19 +346,19 @@ Son los términos que se usan en cualquier servidor de rol. Los capítulos sigui
 
 | Código | Hecho | Multa | Prisión |
 | --- | --- | --- | --- |
-| C07 | Amenazas o coacciones | $1,000 | 3 min |
-| C08 | Agresión con lesiones leves | $1,000 | 3 min |
-| C09 | Agresión con lesiones graves | $2,000 | 8 min |
-| C10 | Robo con intimidación a una persona o una tienda | $1,500 | 5 min |
-| C11 | Robo a joyería, sucursal bancaria o furgón blindado | $2,500 | 10 min |
-| C12 | Robo al banco central | $4,000 | 15 min |
-| C13 | Secuestro | $2,000 | 8 min |
-| C14 | Extorsión | $2,000 | 6 min |
-| C15 | Intento de homicidio | $3,000 | 12 min |
-| C16 | Homicidio | $4,000 | 18 min |
-| P01 | Suplantación de autoridad | $1,500 | 5 min |
-| P02 | Soborno o corrupción de un cargo público | $2,500 | 8 min |
-| P03 | Falsificación de un expediente público | $2,000 | 6 min |
+| C07 | Amenazas o coacciones | $1,000 | 10 min |
+| C08 | Agresión con lesiones leves | $1,000 | 10 min |
+| C09 | Agresión con lesiones graves | $2,000 | 25 min |
+| C10 | Robo con intimidación a una persona o una tienda | $1,500 | 15 min |
+| C11 | Robo a joyería, sucursal bancaria o furgón blindado | $2,500 | 35 min |
+| C12 | Robo al banco central | $4,000 | 50 min |
+| C13 | Secuestro | $2,000 | 25 min |
+| C14 | Extorsión | $2,000 | 20 min |
+| C15 | Intento de homicidio | $3,000 | 40 min |
+| C16 | Homicidio | $4,000 | 60 min |
+| P01 | Suplantación de autoridad | $1,500 | 15 min |
+| P02 | Soborno o corrupción de un cargo público | $2,500 | 25 min |
+| P03 | Falsificación de un expediente público | $2,000 | 20 min |
 
 **19.2 Homicidio.** C16 solo se aplica si la víctima ha muerto de verdad, es decir, con un CK aprobado. Si la víctima reaparece en el hospital o es reanimada, el cargo es C15.
 
@@ -366,11 +366,11 @@ Son los términos que se usan en cualquier servidor de rol. Los capítulos sigui
 
 **20.1 Una conducta, un cargo.** Se aplica el cargo más específico. No se suma el hurto al robo del mismo bien, ni la amenaza que forma parte de ese robo, ni cada señal saltada durante una misma conducción temeraria.
 
-**20.2 Varios delitos.** En una misma escena se aplica entero el cargo más grave y se añade la mitad del segundo más grave, en multa y en tiempo, redondeando hacia arriba. El resto se anota sin sumar pena. Tope de $5,000 y 20 minutos por escena.
+**20.2 Varios delitos.** En una misma escena se aplica entero el cargo más grave y se añade la mitad del segundo más grave, en multa y en tiempo, redondeando hacia arriba. El resto se anota sin sumar pena. Tope de $5,000 y 60 minutos por escena.
 
 **20.3 Tiempo cumplido.** De la prisión se restan los minutos que el detenido ya ha pasado bajo custodia.
 
-**20.4 Ejemplo.** Robo a una tienda y fuga posterior: C10 más la mitad de T06 suman $2,000 y 7 minutos. Con 4 minutos de custodia ya cumplidos, quedan 3.
+**20.4 Ejemplo.** Robo a una tienda y fuga posterior: C10 más la mitad de T06 suman $2,000 y 20 minutos. Con 4 minutos de custodia ya cumplidos, quedan 16.
 
 **20.5 Incautaciones.** Se incauta lo relacionado con el delito: armas, mercancía y lo robado, que vuelve a su dueño. No se retira patrimonio ajeno al hecho. Si el detenido no puede pagar la multa, la deuda queda registrada.
 
