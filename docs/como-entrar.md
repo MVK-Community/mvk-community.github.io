@@ -50,7 +50,7 @@ Al aprobar recibes el rol **Ciudadano** y se te abren los canales de la ciudad.
 
 En el canal **estado-servidor** del Discord tienes el estado de la ciudad en directo y el botón para entrar. También puedes usar el enlace directo:
 
-[Entrar a MVK Community](https://cfx.re/join/4ga4je8){ .md-button .md-button--primary }
+[Entrar a MVK Community](https://cfx.re/join/gaqx46q){ .md-button .md-button--primary }
 
 Después, crea tu personaje y sigue con los [primeros pasos](primeros-pasos.md).
 
