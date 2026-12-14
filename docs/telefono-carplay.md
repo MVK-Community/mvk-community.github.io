@@ -26,6 +26,7 @@ Algunas de sus apps:
 - Tu dinero está repartido entre **efectivo** (lo que llevas encima) y **banco**.
 - El efectivo se puede perder o te lo pueden robar; el dinero del banco está más seguro.
 - Usa los cajeros o el banco para ingresar y sacar dinero.
+- En las tiendas de ropa puedes pagar con efectivo o con el banco: si no llevas suficiente encima, se cobra de tu cuenta.
 
 ## CarPlay
 
