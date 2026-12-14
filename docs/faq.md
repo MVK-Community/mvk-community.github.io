@@ -49,7 +49,7 @@ Pulsa una pregunta para ver la respuesta. Si la tuya no está, abre un ticket en
 ## Soporte y sanciones
 
 ??? question "He encontrado un fallo (bug)"
-    Repórtalo con `/report [texto]` o en el Discord. Aprovecharlo se sanciona.
+    Escribe `/bug` dentro del juego y cuenta dónde estabas y qué hacías; nos llega directo. ¿Tienes una idea? Usa `/sugerencia`. Aprovechar un fallo se sanciona.
 
 ??? question "Me han sancionado y no estoy de acuerdo"
     Abre un ticket de apelación en el Discord, con calma y aportando pruebas (clip o vídeo). El procedimiento está en el [capítulo 16 de la normativa](normas.md#16-staff-y-reportes).
