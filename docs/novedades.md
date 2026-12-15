@@ -13,7 +13,7 @@ Lo último que ha llegado a la ciudad, tal y como se anuncia dentro del juego. L
 - **IDs a la vista.** Escribe `/verids` para ver la ID de la gente cercana encima de su cabeza y `/ocultarids` para quitarlas. Solo las ves tú.
 - **Silencio al caer.** Si caes herido o mueres, no puedes hablar por voz ni por radio hasta que te atiendan. El chat sigue disponible.
 - **Llévalo en brazos.** Puedes cargar en brazos a cualquier persona con el ojo, no solo a los heridos. Suéltala con la ++x++; y si te cargan a ti, también te sueltas con la ++x++.
-- **Enfermera en Pillbox.** ¿No hay médicos de guardia? La enfermera de la entrada de Pillbox te atiende y te deja como nuevo por 1.500 $. También puedes llevarle a un herido.
+- **Enfermera en Pillbox.** ¿No hay médicos de guardia? La enfermera de la entrada de Pillbox te atiende y te deja como nuevo por 100 $. También puedes llevarle a un herido.
 - **Cuidado ahí fuera.** El efectivo va en el inventario como billetes. Si caes y reapareces en el hospital, lo pierdes todo: objetos, armas y dinero en mano. Pide un médico y sal entero.
 - **Vendas y chalecos.** Las vendas te curan: úsalas tú mismo cuando estés herido. El chaleco normal da media armadura y el pesado la completa.
 - **Trabajo en el concesionario.** El Premium Deluxe ya tiene plantilla: si trabajas allí, vendes coches y la empresa se lleva su parte. En el HUD verás si estás de servicio.
