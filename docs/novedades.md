@@ -8,6 +8,7 @@ Lo último que ha llegado a la ciudad, tal y como se anuncia dentro del juego. L
 
 ## 15 de diciembre de 2026
 
+- **Silencio al caer.** Si caes herido o mueres, no puedes hablar por voz ni por radio hasta que te atiendan. El chat sigue disponible.
 - **Llévalo en brazos.** Puedes cargar en brazos a cualquier persona con el ojo, no solo a los heridos. Suéltala con la ++x++.
 - **Enfermera en Pillbox.** ¿No hay médicos de guardia? La enfermera de la entrada de Pillbox te atiende y te deja como nuevo por 1.500 $. También puedes llevarle a un herido.
 - **Cuidado ahí fuera.** El efectivo va en el inventario como billetes. Si caes y reapareces en el hospital, lo pierdes todo: objetos, armas y dinero en mano. Pide un médico y sal entero.
