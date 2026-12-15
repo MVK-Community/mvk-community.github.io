@@ -8,6 +8,8 @@ Lo último que ha llegado a la ciudad, tal y como se anuncia dentro del juego. L
 
 ## 15 de diciembre de 2026
 
+- **Peak Towers.** Nuevo 24/7, tienda de ropa con probador y Fleeca con cajero atendiendo.
+- **RCP profesional.** La RCP solo la hacen los médicos, con un botiquín, y el paciente vuelve en sí al momento.
 - **IDs a la vista.** Escribe `/verids` para ver la ID de la gente cercana encima de su cabeza y `/ocultarids` para quitarlas. Solo las ves tú.
 - **Silencio al caer.** Si caes herido o mueres, no puedes hablar por voz ni por radio hasta que te atiendan. El chat sigue disponible.
 - **Llévalo en brazos.** Puedes cargar en brazos a cualquier persona con el ojo, no solo a los heridos. Suéltala con la ++x++; y si te cargan a ti, también te sueltas con la ++x++.
