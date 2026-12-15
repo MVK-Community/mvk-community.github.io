@@ -6,6 +6,13 @@ description: Lo último que ha llegado a MVK Community.
 
 Lo último que ha llegado a la ciudad, tal y como se anuncia dentro del juego. Lo más reciente, arriba.
 
+## 15 de diciembre de 2026
+
+- **Enfermera en Pillbox.** ¿No hay médicos de guardia? La enfermera de la entrada de Pillbox te atiende y te deja como nuevo por 1.500 $. También puedes llevarle a un herido.
+- **Cuidado ahí fuera.** El efectivo va en el inventario como billetes. Si caes y reapareces en el hospital, lo pierdes todo: objetos, armas y dinero en mano. Pide un médico y sal entero.
+- **Vendas y chalecos.** Las vendas te curan: úsalas tú mismo cuando estés herido. El chaleco normal da media armadura y el pesado la completa.
+- **Trabajo en el concesionario.** El Premium Deluxe ya tiene plantilla: si trabajas allí, vendes coches y la empresa se lleva su parte. En el HUD verás si estás de servicio.
+
 ## 14 de diciembre de 2026
 
 - **Tu voz cuenta.** Nuevo buzón: escribe `/sugerencia` para proponer ideas o `/bug` para avisar de un fallo. Leemos todo.
