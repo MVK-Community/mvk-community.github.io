@@ -8,6 +8,7 @@ Lo último que ha llegado a la ciudad, tal y como se anuncia dentro del juego. L
 
 ## 15 de diciembre de 2026
 
+- **IDs a la vista.** Escribe `/verids` para ver la ID de la gente cercana encima de su cabeza y `/ocultarids` para quitarlas. Solo las ves tú.
 - **Silencio al caer.** Si caes herido o mueres, no puedes hablar por voz ni por radio hasta que te atiendan. El chat sigue disponible.
 - **Llévalo en brazos.** Puedes cargar en brazos a cualquier persona con el ojo, no solo a los heridos. Suéltala con la ++x++; y si te cargan a ti, también te sueltas con la ++x++.
 - **Enfermera en Pillbox.** ¿No hay médicos de guardia? La enfermera de la entrada de Pillbox te atiende y te deja como nuevo por 1.500 $. También puedes llevarle a un herido.

@@ -133,5 +133,6 @@ Estos comandos solo funcionan si tienes el trabajo correspondiente.
 | `/streamermode` | Modo streamer (silencia música con copyright) |
 | `/ayuda` | Ayuda rápida con las teclas principales (++i++) |
 | `/discord` · `/wiki` | Te da el enlace al Discord o a esta wiki |
+| `/verids` · `/ocultarids` | Ver u ocultar la ID de la gente cercana encima de su cabeza (solo la ves tú) |
 | `/sugerencia` | Proponer una idea al equipo de MVK |
 | `/bug` | Avisar de algo que falla (di dónde estabas y qué hacías) |
