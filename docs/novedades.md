@@ -8,6 +8,12 @@ Lo último que ha llegado a la ciudad, tal y como se anuncia dentro del juego. L
 
 ## 15 de diciembre de 2026
 
+- **Chat de rol limpio.** Sin avisos de quién entra o sale. Para hablar fuera de personaje usa `/id` (toda la ciudad) u `/oop` (solo los de cerca), y `/ayuda` para pedir una mano. Privados con `/msg` y respóndelos con `/r`.
+- **Tu móvil, siempre contigo.** Ya no lo pierdes al reaparecer en el hospital y nadie te lo puede quitar en un cacheo. Solo puedes llevar uno.
+- **Cacheos con sentido.** Para registrar a alguien tiene que tener las manos arriba, estar esposado o inconsciente. Lo que se le quite sale en el rol con un `/me` automático. Las esposas son un objeto: se gastan al ponerlas y vuelven al quitarlas.
+- **Garaje con la ++e++.** Entra con el coche en la plaza y guárdalo con la ++e++. Y los trabajos de la oficina de empleo ya no te cambian la ropa.
+- **Minería en español.** Menús, horno y venta traducidos, y todo se usa con la ++e++. El mapa del menú de pausa enseña los iconos nada más abrirlo.
+
 - **Mapa más limpio.** Un solo icono por gasolinera y fuera los de sitios que ya no existen.
 - **Mapa más fluido.** Se acabaron los cortes al cargar el mapa y las pantallas en negro. Y en Cayo Perico ya tienes minimapa.
 - **Casino en español.** El Diamond Casino ya habla tu idioma: menús, ruleta de la suerte y fichas.

@@ -43,7 +43,11 @@ description: Todas las teclas y comandos de jugador de MVK Community, ordenados 
 |---|---|
 | `/me [texto]` | Describir una acción de tu personaje |
 | `/do [texto]` | Describir el entorno o un estado |
-| `/ooc [texto]` | Mensaje fuera de personaje (úsalo poco) |
+| `/id [texto]` | Mensaje fuera de personaje (IDS) para toda la ciudad (úsalo poco) |
+| `/oop [texto]` | Mensaje fuera de personaje solo para los que están cerca |
+| `/ayuda [texto]` | Pedir ayuda a toda la ciudad. Sin texto (o con ++i++) abre la ayuda rápida |
+| `/msg [id] [texto]` | Mensaje privado a un jugador |
+| `/r [texto]` | Responder al último mensaje privado (durante 5 minutos) |
 | `/pm [id] [texto]` | Mensaje privado |
 | `/anon [texto]` | Mensaje anónimo |
 | `/911 [texto]` | Llamar a emergencias |
