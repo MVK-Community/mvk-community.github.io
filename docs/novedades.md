@@ -8,6 +8,8 @@ Lo último que ha llegado a la ciudad, tal y como se anuncia dentro del juego. L
 
 ## 15 de diciembre de 2026
 
+- **Mapa más fluido.** Se acabaron los cortes al cargar el mapa y las pantallas en negro. Y en Cayo Perico ya tienes minimapa.
+- **Casino en español.** El Diamond Casino ya habla tu idioma: menús, ruleta de la suerte y fichas.
 - **Peak Towers.** Nuevo 24/7, tienda de ropa con probador y Fleeca con cajero atendiendo.
 - **RCP profesional.** La RCP solo la hacen los médicos, con un botiquín, y el paciente vuelve en sí al momento.
 - **IDs a la vista.** Escribe `/verids` para ver la ID de la gente cercana encima de su cabeza y `/ocultarids` para quitarlas. Solo las ves tú.
